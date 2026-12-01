@@ -1,5 +1,6 @@
 APClips
 Airliners
+AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
@@ -7,6 +8,7 @@ Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
+F3.cool
 GaiaOnline
 GeeksforGeeks
 HackerNews
@@ -14,7 +16,7 @@ Hashnode
 Hubski
 Instapaper
 Linktree
-Mydramalist
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -37,10 +39,10 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
