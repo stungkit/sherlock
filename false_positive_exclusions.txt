@@ -5,16 +5,14 @@ Apple Discussions
 Archive.org
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
-Houzz
 Hubski
 Instapaper
-Itch.io
 Linktree
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -36,7 +34,9 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
