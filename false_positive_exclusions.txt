@@ -6,18 +6,15 @@ Archive.org
 Championat
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
-Flipboard
 GaiaOnline
 GeeksforGeeks
 Hashnode
-Houzz
 Hubski
 Instapaper
-Itch.io
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -40,6 +37,7 @@ authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 mercadolivre
 opennet
