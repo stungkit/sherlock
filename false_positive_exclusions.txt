@@ -3,7 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
 Championat
 Chatujme.cz
 Codecademy
@@ -11,7 +10,6 @@ Codolio
 DMOJ
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -20,6 +18,7 @@ Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -48,4 +47,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
